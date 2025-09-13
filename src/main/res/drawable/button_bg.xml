@@ -1,0 +1,8 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#C0C0C0" /> <!-- Warna abu-abu -->
+    <corners android:radius="30dp"/>  <!-- Biar tetap bulat -->
+    <stroke
+        android:width="2dp"
+        android:color="#ffffff"/> <!-- Border abu-abu tua -->
+</shape>
